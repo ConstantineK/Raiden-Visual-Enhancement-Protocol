@@ -1,0 +1,5 @@
+/target
+/.idea
+*.pdb
+*.exe
+*.zip

@@ -7,6 +7,8 @@ graphics options launches at a custom resolution instead.
 This tool does not include, redistribute, or modify any game assets. You must
 own the game and select your local game executable.
 
+![MGR Patcher screenshot](docs/images/screenshot.png)
+
 ## What it does
 
 - Finds or lets you browse to `METAL GEAR RISING REVENGEANCE.exe`.
